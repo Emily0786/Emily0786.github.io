@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emily Jia Li Wang — Strategy Director</title>
+  <meta name="description" content="Emily Jia Li Wang (艾米丽 王佳丽) — Strategy Director at Green Rubino, Seattle. Personal card & bilingual career site." />
+  <link rel="canonical" href="https://Emily0786.github.io/"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#121a2b;
+      --muted:#94a3b8;
+      --text:#e6edf6;
+      --accent:#4f46e5;
+      --accent-2:#22c55e;
+      --radius:18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji','Segoe UI Emoji', 'Segoe UI Symbol';
+      color:var(--text); background:radial-gradient(1200px 800px at 85% -10%, rgba(34,197,94,.18), transparent 60%),
+                       radial-gradient(900px 700px at -15% 20%, rgba(79,70,229,.25), transparent 60%),
+                       var(--bg);
+      line-height:1.6;
+    }
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1100px; margin:0 auto; padding:24px 20px 80px}
+    header{
+      position:sticky; top:0; z-index:50; backdrop-filter:saturate(140%) blur(8px);
+      background:linear-gradient(to bottom, rgba(11,18,32,.9), rgba(11,18,32,.55));
+      border-bottom:1px solid rgba(148,163,184,.12);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 20px; max-width:1100px; margin:0 auto}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:700}
+    .links{display:flex; gap:18px; flex-wrap:wrap}
+    .links a{opacity:.85}
+    .links a:hover{opacity:1}
+    .lang-toggle {cursor:pointer; padding:8px 12px; border-radius:10px; background:#0f1626; border:1px solid rgba(148,163,184,.18); font-size:13px; color:#e6edf6}
+
+    .hero{display:grid; grid-template-columns:1.12fr .88fr; gap:32px; align-items:center; margin-top:28px}
+    .hero-card{background:rgba(18,26,43,.85); border:1px solid rgba(148,163,184,.15); border-radius:var(--radius); padding:36px; box-shadow:var(--shadow)}
+    h1{font-size:44px; line-height:1.15; margin:0 0 10px; letter-spacing:.2px}
+    .subtitle{color:var(--muted); margin-bottom:18px}
+    .quote{background:#0f1626; border:1px solid rgba(148,163,184,.18); color:#c7d2fe; padding:10px 14px; border-radius:12px; font-size:14px; margin-bottom:16px}
+    .cta{display:flex; gap:10px; flex-wrap:wrap}
+
+    section{margin-top:38px}
+    .panel{background:var(--panel); border:1px solid rgba(148,163,184,.14); border-radius:var(--radius); padding:26px}
+    .section-title{font-size:22px; margin:0 0 12px}
+    .timeline{display:grid; gap:14px}
+    .item{background:#0f1626; border:1px solid rgba(148,163,184,.14); border-radius:14px; padding:16px}
+    .item h3{margin:0 0 6px; font-size:16px}
+    .item .meta{color:var(--muted); font-size:13px}
+    .skills{display:flex; flex-wrap:wrap; gap:10px}
+    .chip{padding:8px 12px; border-radius:999px; background:#0f1626; border:1px solid rgba(148,163,184,.18); font-size:13px}
+
+    footer{margin:56px 0 0; color:var(--muted); text-align:center; font-size:13px}
+
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div>
+          <div data-en="Emily Jia Li Wang" data-zh="艾米丽 王佳丽">Emily Jia Li Wang (艾米丽 王佳丽)</div>
+          <small style="color:var(--muted)" data-en="Strategy Director · Green Rubino, Seattle" data-zh="战略总监 · 西雅图 Green Rubino">Strategy Director · Green Rubino, Seattle</small>
+        </div>
+      </div>
+      <div class="links" role="navigation" aria-label="Primary">
+        <a href="#about" data-en="About" data-zh="关于">About</a>
+        <a href="#experience" data-en="Experience" data-zh="经历">Experience</a>
+        <a href="#education" data-en="Education" data-zh="教育">Education</a>
+        <a href="#skills" data-en="Skills" data-zh="技能">Skills</a>
+        <a href="#ventures" data-en="Ventures" data-zh="投资">Ventures</a>
+        <a href="#charity" data-en="Charity" data-zh="慈善">Charity</a>
+      </div>
+      <button class="lang-toggle" id="langBtn">中文</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="about">
+      <div class="hero-card">
+        <h1 data-en="Hello! I'm Emily Jia Li Wang" data-zh="你好！我是艾米丽 王佳丽">Hello! I'm Emily Jia Li Wang</h1>
+        <p class="subtitle" data-en="38 years old · July 26, 1987 · 168cm · 53kg<br>Cheerful, gentle, emotional in life, rational at work, with positive values and energy." data-zh="38岁 · 1987年7月26日 · 168cm · 53kg<br>开朗、温柔，生活中感性，工作中理性，三观正，正能量。">38岁 · 1987年7月26日 · 168cm · 53kg<br>开朗、温柔，生活中感性，工作中理性，三观正，正能量。</p>
+        <p data-en="Hobbies: Yoga, Travel, Reading, Golf, Classical Music, Wine Tasting" data-zh="爱好：瑜伽、旅行、阅读、高尔夫、古典音乐、红酒品鉴">爱好：瑜伽、旅行、阅读、高尔夫、古典音乐、红酒品鉴</p>
+      </div>
+    </section>
+
+    <section id="bio">
+      <div class="panel">
+        <h2 class="section-title" data-en="About" data-zh="关于">About</h2>
+        <p data-en="Strategy Director at Green Rubino (Seattle). Focused on strategic planning, business insights, cross-cultural team leadership and market expansion with deep experience across Asia-Pacific and North America." data-zh="现任西雅图 Green Rubino 战略总监（Strategy Director），专注战略规划、商业洞察、跨文化团队领导及市场拓展，具备亚太与北美市场的深厚经验。">现任西雅图 Green Rubino 战略总监（Strategy Director），专注战略规划、商业洞察、跨文化团队领导及市场拓展，具备亚太与北美市场的深厚经验。</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="panel">
+        <h2 class="section-title" data-en="Experience" data-zh="经历">Experience</h2>
+        <div class="timeline">
+          <div class="item" data-en="2010–2012 · TechStart · Market Analyst — Adapted to the US workplace; led user‑segmentation analysis for an app launch; first all‑hands presentation recognized by CEO." data-zh="2010–2012 · TechStart · 市场分析员——初到美国西雅图，通过数据分析支持应用发布并成功吸引第一批用户；第一次在全员会上展示可视化报告，获得CEO肯定。">2010–2012 · TechStart · 市场分析员——初到美国西雅图，通过数据分析支持应用发布并成功吸引第一批用户；第一次在全员会上展示可视化报告，获得CEO肯定。</div>
+          <div class="item" data-en="2012–2016 · Entrepreneur · Co‑founder, LocalBridge — Built a neighborhood deals platform. Despite closure, gained key lessons: understand user motivation, team trust > model, failure ≠ shame." data-zh="2012–2016 · 创业 · LocalBridge 联合创始人——创建“邻里优惠平台”。虽最终关闭，但收获三点：理解用户动机；团队稳定与信任重于模型；失败不可耻。">2012–2016 · 创业 · LocalBridge 联合创始人——创建“邻里优惠平台”。虽最终关闭，但收获三点：理解用户动机；团队稳定与信任重于模型；失败不可耻。</div>
+          <div class="item" data-en="2017–Present · Green Rubino · Strategy Director — Rose from Account Executive to leading a 10‑person strategy team; drove brand strategy, market expansion, and Asian‑American outreach." data-zh="2017–至今 · Green Rubino · Strategy Director——从客户经理晋升至战略总监，带领10人团队；在品牌战略、市场拓展与亚裔市场沟通方面取得突出成绩。">2017–至今 · Green Rubino · Strategy Director——从客户经理晋升至战略总监，带领10人团队；在品牌战略、市场拓展与亚裔市场沟通方面取得突出成绩。</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="panel">
+        <h2 class="section-title" data-en="Education" data-zh="教育">Education</h2>
+        <p data-en="National University of Singapore (NUS), BBA in Marketing — Graduated July 2009." data-zh="新加坡国立大学（NUS）市场营销学士——2009年7月毕业。">新加坡国立大学（NUS）市场营销学士——2009年7月毕业。</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="panel">
+        <h2 class="section-title" data-en="Skills" data-zh="技能">Skills</h2>
+        <div class="skills">
+          <span class="chip" data-en="Strategic Planning" data-zh="战略规划与商业洞察">战略规划与商业洞察</span>
+          <span class="chip" data-en="Finance & Investments" data-zh="金融与投资管理">金融与投资管理</span>
+          <span class="chip" data-en="Cross‑Cultural Leadership" data-zh="跨文化团队领导">跨文化团队领导</span>
+          <span class="chip" data-en="Market Expansion & Brand" data-zh="市场拓展与品牌建设">市场拓展与品牌建设</span>
+          <span class="chip" data-en="Negotiation & Comms" data-zh="谈判与商务沟通">谈判与商务沟通</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures">
+      <div class="panel">
+        <h2 class="section-title" data-en="Ventures" data-zh="投资">Ventures</h2>
+        <p data-en="Since early 2022, co‑invested in a women’s health & postpartum AI digital‑health platform in Seattle; responsible for market strategy & brand; holding 20% preferred equity; profitable since 2024." data-zh="2022年初与叔叔在西雅图投资女性健康与产后护理AI数字健康平台，我负责市场战略与品牌定位；持有20%优先股权；自2024年起实现盈利。">2022年初与叔叔在西雅图投资女性健康与产后护理AI数字健康平台，我负责市场战略与品牌定位；持有20%优先股权；自2024年起实现盈利。</p>
+      </div>
+    </section>
+
+    <section id="charity">
+      <div class="panel">
+        <h2 class="section-title" data-en="Charity" data-zh="慈善">Charity</h2>
+        <p data-en="Bridges Across Generations — Seattle’s Chinatown‑International District community & nearby nursing homes; spring & autumn fixed charity days; mission: care, cultural exchange, and assistance for seniors, especially Asian & immigrant elders." data-zh="“Bridges Across Generations”——西雅图国际区社区中心及周边养老院；每年春秋两季固定公益日；宗旨：为长者（尤其亚裔与移民背景）提供关怀、文化交流与生活协助。">“Bridges Across Generations”——西雅图国际区社区中心及周边养老院；每年春秋两季固定公益日；宗旨：为长者（尤其亚裔与移民背景）提供关怀、文化交流与生活协助。</p>
+        <p data-en="Bright Horizons for Kids — Seattle focus on immigrant & low‑income children; Singapore & SE Asia focus on children in remote/underprivileged areas; mission: education, healthcare, and digital‑skills support for fair starts." data-zh="“Bright Horizons for Kids”——西雅图关注移民与低收入家庭儿童；新加坡及东南亚关注偏远及贫困社区学龄儿童；使命：通过教育、医疗与数字技能支持，让孩子们拥有公平起点。">“Bright Horizons for Kids”——西雅图关注移民与低收入家庭儿童；新加坡及东南亚关注偏远及贫困社区学龄儿童；使命：通过教育、医疗与数字技能支持，让孩子们拥有公平起点。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Emily Jia Li Wang · All rights reserved · <span data-en="Hosted on GitHub Pages" data-zh="托管于 GitHub Pages">托管于 GitHub Pages</span></footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.getElementById('langBtn');
+    let currentLang = 'zh';
+    btn.addEventListener('click', () => {
+      currentLang = currentLang === 'zh' ? 'en' : 'zh';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.innerHTML = el.getAttribute(`data-${currentLang}`);
+      });
+      btn.textContent = currentLang === 'zh' ? '中文' : 'English';
+    });
+  </script>
+</body>
+</html>
